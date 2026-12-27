@@ -1,0 +1,11 @@
+{
+  "format": "ligafoot-mod",
+  "version": 1,
+  "forceRuler": "ea",
+  "teams": {
+    "banfield": {
+      "kit1": "https://rhuansene.github.io/ligafoot-kits/banfield/kit1.png",
+      "kit2": "https://rhuansene.github.io/ligafoot-kits/banfield/kit2.png"
+    }
+  }
+}
